@@ -1,0 +1,11 @@
+{
+  "ContractName": "wkeyDAO2",
+  "CompilerVersion": "v0.7.5+commit.eb77ed08",
+  "Proxy": "0",
+  "Implementation": "",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "LicenseType": "",
+  "EVMVersion": "istanbul",
+  "ConstructorArguments": "000000000000000000000000ea52fe6730078b5a55c26971ec3351eba873aa9100000000000000000000000014734534efc59d3dcdbecccfe79c74fda0e124a800000000000000000000000000000000000000000000000000000000000186a0"
+}
