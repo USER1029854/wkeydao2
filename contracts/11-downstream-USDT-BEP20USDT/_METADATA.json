@@ -1,0 +1,11 @@
+{
+  "ContractName": "BEP20USDT",
+  "CompilerVersion": "v0.5.16+commit.9c3226ce",
+  "Proxy": "0",
+  "Implementation": "",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "LicenseType": "Apache-2.0",
+  "EVMVersion": "Default",
+  "ConstructorArguments": ""
+}

@@ -1,0 +1,11 @@
+{
+  "ContractName": "ProxyAdmin",
+  "CompilerVersion": "v0.8.9+commit.e5eed63a",
+  "Proxy": "0",
+  "Implementation": "",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "LicenseType": "",
+  "EVMVersion": "Default",
+  "ConstructorArguments": ""
+}
